@@ -9,3 +9,5 @@ Data files used here extracted from:
 - Nómina MESCyT Fijos 2025 (https://mescyt.gob.do/transparencia/recursos-humanos/nominas/personal-fijo)
 - Nómina ITLA Fijos 2025 (https://transparencia.itla.edu.do/recursos-humanos/nominas/)
 - Nómina MINPRE Fijos 2025 (https://minpre.gob.do/transparencia/recursos-humanos/nomina-empleados/)
+- epic games store-video games (https://www.kaggle.com/datasets/brunovr/metacritic-videogames-data)
+- metacritic games-data (https://www.kaggle.com/datasets/ramjasmaurya/epic-games-store)
